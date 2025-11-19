@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+}
+h1{
+    color: #333;
+    margin: 20px 0;
+    font-size: 2em;
+    transition: color 0.5s;
+}
+.animate {
+    animation: slideIn 1s ease-out forwards;
+}
+@keyframes slideIn {
+    0% {
+        transform: translateZ(-200px) scale(0);
+        opacity: 0;
+    }
+    100% {
+        transform: translateZ(200px) scale(6);
+        opacity: 1;
+    }
+}
